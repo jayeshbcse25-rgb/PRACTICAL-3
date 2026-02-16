@@ -1,0 +1,24 @@
+<html>
+<title> Practical 3 </title>
+<body bgcolor = "grey">
+<h1> Jayesh Bele  </h1>
+<h2> CS25021 </h2>
+<ol>
+<li> I </li>
+<li> am </li>
+<li> fine </li>
+</ol>
+<ul>
+<li> How </li>
+<li> are </li>
+<li> you </il>
+</ul>
+<dl>
+<dt> SECTION A </dt>
+<dd> God is Great </dd>
+</dl>
+<a href="pre EE.pdf">
+<h3>click here</h3>
+</a>
+<img src = "C:\Users\HP\Downloads\cricket.jpg" height="200" width="200">
+</html>
